@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+# Node / Tauri
+node_modules/
+ui/node_modules/
+ui/dist/
+ui/src-tauri/target/
+# Models & media & output
+models/
+output/
+*.mp4
+*.mov
+*.wav
+*.log
+# OS / tooling
+.DS_Store
+.claude/
+.env
+.env.*

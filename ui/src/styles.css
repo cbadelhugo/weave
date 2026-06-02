@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0E0F12;
+  --color-surface: #16181D;
+  --color-elevated: #1C1F26;
+  --color-line: #2A2D36;
+  --color-line-soft: rgba(255, 255, 255, 0.06);
+  --color-ink: #F5F6F8;
+  --color-ink-2: #A4A8B5;
+  --color-ink-3: #6C7080;
+  --color-lime: #C9F84A;
+  --color-lime-soft: rgba(201, 248, 74, 0.15);
+  --color-lila: #A99DFB;
+  --color-rose: #FF8A9E;
+  --color-danger: #FF6B5C;
+  --color-warn: #FFC857;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --radius-card: 18px;
+  --radius-pill: 999px;
+}
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-lime-soft);
+  color: var(--color-lime);
+}
+
+/* Mono utility */
+.mono { font-family: var(--font-mono); }

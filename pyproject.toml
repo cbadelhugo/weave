@@ -1,0 +1,33 @@
+[project]
+name = "weave"
+version = "0.0.1"
+description = "AI-agent video editor for Mac, 100% local."
+authors = [{name = "Hugo Martin"}]
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1",
+    "rich>=13.7",
+    "pydantic>=2.6",
+    "ffmpeg-python>=0.2",
+    "platformdirs>=4.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+weave = "weave.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["weave*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
